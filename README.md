@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 26,660 · **Forks**: 1,736 · **Open issues**: 1,696 · **Contributors**: 168
+- **Stars**: 26,659 · **Forks**: 1,737 · **Open issues**: 1,696 · **Contributors**: 168
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 0 | 2 | 1 | 1 | 0 |
-| last60d | 2026-10-09 | 0 | 0 | 2 | 2 | 1 | 3 |
-| 90d | 2026-09-09 | 0 | 0 | 3 | 4 | 1 | 3 |
-| last180d | 2026-06-11 | 0 | 0 | 4 | 4 | 1 | 14 |
-| 360d | 2025-12-13 | 3 | 3 | 6 | 11 | 1 | 45 |
-| last720d | 2024-12-18 | 5 | 4 | 9 | 26 | 1 | 86 |
+| 30d | 2026-11-09 | 0 | 0 | 2 | 1 | 1 | 0 |
+| last60d | 2026-10-10 | 0 | 0 | 2 | 2 | 1 | 3 |
+| 90d | 2026-09-10 | 0 | 0 | 3 | 4 | 1 | 3 |
+| last180d | 2026-06-12 | 0 | 0 | 4 | 4 | 1 | 14 |
+| 360d | 2025-12-14 | 3 | 3 | 6 | 11 | 1 | 45 |
+| last720d | 2024-12-19 | 5 | 4 | 9 | 26 | 1 | 86 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for nodemon lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:51:31Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:35:55Z._
