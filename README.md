@@ -14,11 +14,11 @@ x install nodemon
 
 ## Code insight
 
-Total: **16,037** lines of code across **105** files in the top 5 languages.
+Total: **16,044** lines of code across **105** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Json | 10,076 | 0 | 0 | 26 |
+| Json | 10,083 | 0 | 0 | 26 |
 | JavaScript | 5,538 | 650 | 1,018 | 76 |
 | Css | 152 | 1 | 29 | 1 |
 | Html | 105 | 0 | 14 | 1 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v3.1.14` (2026-02-20)
-- **Last commit**: 2026-11-02
+- **Latest**: `v3.1.15` (2026-12-28)
+- **Last commit**: 2026-12-28
 
 ## Popularity
 
-- **Stars**: 26,651 · **Forks**: 1,735 · **Open issues**: 1,697 · **Contributors**: 168
+- **Stars**: 26,654 · **Forks**: 1,735 · **Open issues**: 1,697 · **Contributors**: 169
 
 ## Totals (cumulative)
 
-- **Releases**: 107 · **Merged PRs**: 313 · **Open PRs**: 13 · **Closed issues**: 1694 · **Open issues**: 3 · **Commits**: 1489
+- **Releases**: 108 · **Merged PRs**: 314 · **Open PRs**: 12 · **Closed issues**: 1695 · **Open issues**: 2 · **Commits**: 1490
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-29 | 0 | 0 | 2 | 1 | 1 | 0 |
-| 90d | 2026-09-29 | 0 | 0 | 2 | 3 | 1 | 3 |
-| last180d | 2026-07-01 | 0 | 0 | 4 | 4 | 1 | 12 |
-| 360d | 2026-01-02 | 3 | 3 | 6 | 11 | 1 | 41 |
-| last720d | 2025-01-07 | 5 | 4 | 9 | 26 | 1 | 84 |
+| 30d | 2026-11-29 | 1 | 0 | 0 | 0 | 0 | 1 |
+| last60d | 2026-10-30 | 1 | 1 | 1 | 2 | 0 | 1 |
+| 90d | 2026-09-30 | 1 | 1 | 1 | 4 | 0 | 4 |
+| last180d | 2026-07-02 | 1 | 1 | 3 | 5 | 0 | 13 |
+| 360d | 2026-01-03 | 4 | 4 | 5 | 12 | 0 | 42 |
+| last720d | 2025-01-08 | 6 | 5 | 8 | 27 | 0 | 85 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for nodemon lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T06:47:36Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:18:04Z._
